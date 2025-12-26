@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Шаурмечная</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-container">
+    <h1 class="logo">ШАУРМЕЧНАЯ</h1>
+    <nav class="nav">
+      <a href="#about" class="nav-btn active">Главная</a>
+      <a href="#menu" class="nav-btn">Меню</a>
+      <a href="#advantages" class="nav-btn">Преимущества</a>
+      <a href="#contacts" class="nav-btn">Контакты</a>
+      <a href="#reviews" class="nav-btn">Отзывы</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main-container">
+  <div class="sections-wrapper">
+    <section class="section active" id="about" data-index="0">
+      <div class="section-content">
+        <h2 class="title-animate">ДОБРО ПОЖАЛОВАТЬ В НАШУ ШАУРМЕЧНУЮ!</h2>
+        <p class="text-animate">Мы - настоящая кавказская шаурмечная, которая уже более 10 лет радует гостей своими вкусными и сытными блюдами.</p>
+        <p class="text-animate">Каждое утро мы закупаем свежее мясо, овощи и зелень. Все готовится непосредственно перед подачей.</p>
+        <p class="text-animate">У нас вы найдете не только знаменитую шаурму, но и другие вкусные блюда.</p>
+        <div class="scroll-hint">
+          <div class="arrow">↓</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="menu" data-index="1">
+      <div class="section-content">
+        <h2 class="title-animate">НАШЕ МЕНЮ</h2>
+        <p class="text-animate">В нашем меню представлены блюда, которые стали хитами среди наших постоянных гостей. Все готовится на ваших глазах из свежих ингредиентов.</p>
+        <div class="menu-items">
+          <div class="menu-item text-animate">
+            <h3>ШАУРМА КЛАССИЧЕСКАЯ</h3>
+            <p>Настоящая кавказская шаурма с мясом на выбор, свежими овощами и домашними соусами в армянской лепешке.</p>
+          </div>
+          <div class="menu-item text-animate">
+            <h3>БУРГЕР "КАВКАЗСКИЙ"</h3>
+            <p>Сочный бургер с говяжьей котлетой, сыром, овощами и фирменным соусом в домашней булочке.</p>
+          </div>
+          <div class="menu-item text-animate">
+            <h3>КАРТОФЕЛЬ ФРИ</h3>
+            <p>Хрустящий картофель фри, приготовленный по особой технологии с соусами на выбор.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="shawarma" data-index="2">
+      <div class="section-content">
+        <h2 class="title-animate">ШАУРМА - НАШЕ КОРОННОЕ БЛЮДО</h2>
+        <div class="dish-info">
+          <h3 class="text-animate">Что входит в нашу шаурму?</h3>
+          <ul class="text-animate">
+            <li>Мясо на выбор: курица или говядина</li>
+            <li>Свежие овощи: помидоры, огурцы, капуста, лук, зелень</li>
+            <li>Три домашних соуса: чесночный, острый и фирменный</li>
+            <li>Армянская лепешка свежеиспеченная</li>
+          </ul>
+        </div>
+        <div class="dish-info">
+          <h3 class="text-animate">Варианты шаурмы:</h3>
+          <ul class="text-animate">
+            <li>Классическая куриная шаурма</li>
+            <li>Говяжья шаурма</li>
+            <li>Острая шаурма</li>
+            <li>Сырная шаурма</li>
+          </ul>
+        </div>
+        <a href="#menu" class="back-btn">← Назад в меню</a>
+      </div>
+    </section>
+
+    <section class="section" id="burger" data-index="3">
+      <div class="section-content">
+        <h2 class="title-animate">БУРГЕР "КАВКАЗСКИЙ"</h2>
+        <div class="dish-info">
+          <h3 class="text-animate">Ингредиенты нашего бургера:</h3>
+          <ul class="text-animate">
+            <li>Котлета из говяжьего фарша</li>
+            <li>Домашняя булочка с кунжутом</li>
+            <li>Сыр чеддер</li>
+            <li>Свежие овощи: салат, помидоры, огурчики</li>
+            <li>Фирменный соус</li>
+          </ul>
+        </div>
+        <div class="dish-info">
+          <h3 class="text-animate">Дополнения к бургеру:</h3>
+          <ul class="text-animate">
+            <li>Порцией картофеля фри</li>
+            <li>Беконом</li>
+            <li>Второй котлетой</li>
+          </ul>
+        </div>
+        <a href="#menu" class="back-btn">← Назад в меню</a>
+      </div>
+    </section>
+
+    <section class="section" id="fries" data-index="4">
+      <div class="section-content">
+        <h2 class="title-animate">КАРТОФЕЛЬ ФРИ</h2>
+        <div class="dish-info">
+          <h3 class="text-animate">Наш секрет идеального картофеля фри:</h3>
+          <p class="text-animate">Мы используем специальный сорт картофеля. Картофель нарезается вручную каждый день.</p>
+          <p class="text-animate">Технология приготовления: картофель проходит двойную обжарку для хрустящей корочки.</p>
+        </div>
+        <div class="dish-info">
+          <h3 class="text-animate">Наши домашние соусы:</h3>
+          <p class="text-animate">К каждой порции картофеля фри вы можете выбрать один соус:</p>
+          <ul class="text-animate">
+            <li>Кетчуп</li>
+            <li>Чесночный</li>
+            <li>Сырный</li>
+            <li>Острый</li>
+          </ul>
+        </div>
+        <a href="#menu" class="back-btn">← Назад в меню</a>
+      </div>
+    </section>
+
+    <section class="section" id="advantages" data-index="5">
+      <div class="section-content">
+        <h2 class="title-animate">ПОЧЕМУ ВЫБИРАЮТ НАС?</h2>
+        <div class="advantages">
+          <div class="advantage text-animate">
+            <h3>СВЕЖИЕ ПРОДУКТЫ</h3>
+            <p>Каждое утро мы закупаем продукты на рынке. Только свежее мясо и овощи.</p>
+          </div>
+          <div class="advantage text-animate">
+            <h3>ТРАДИЦИОННЫЕ РЕЦЕПТЫ</h3>
+            <p>Наши рецепты передаются из поколения в поколение.</p>
+          </div>
+          <div class="advantage text-animate">
+            <h3>БОЛЬШИЕ ПОРЦИИ</h3>
+            <p>Наши порции на 30% больше, чем в обычных фастфуд-заведениях.</p>
+          </div>
+          <div class="advantage text-animate">
+            <h3>БЫСТРАЯ ДОСТАВКА</h3>
+            <p>Быстрая доставка по городу.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts" data-index="6">
+      <div class="section-content">
+        <h2 class="title-animate">КОНТАКТЫ</h2>
+        <div class="contact-info">
+          <div class="contact-item text-animate">
+            <h3>АДРЕС:</h3>
+            <p>ул. Пушкина, дом Колотушкина</p>
+          </div>
+          <div class="contact-item text-animate">
+            <h3>ТЕЛЕФОН:</h3>
+            <p>8-977-777-777-77</p>
+          </div>
+          <div class="contact-item text-animate">
+            <h3>РЕЖИМ РАБОТЫ:</h3>
+            <p>Ежедневно с 10:00 до 23:00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="section" id="reviews" data-index="7">
+      <div class="section-content">
+        <h2 class="title-animate">ОТЗЫВЫ</h2>
+        <div class="reviews">
+     
+          <div class="review text-animate">
+            <p>"Шаурменая нравиться и изысканный вкус шаурмы привлекает"</p>
+            <p class="author">- Алимирза</p>
+          </div>
+          
+        
+          <div class="review text-animate">
+            <p>"Шаурма не нравиться так как много соуса"</p>
+            <p class="author">- Рамазан</p>
+          </div>
+          
+     
+          <div class="review text-animate">
+            <p>"Шаурма нравиться много соуса"</p>
+            <p class="author">- Адам</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <p>© 2025 ШАУРМЕЧНАЯ</p>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const sections = document.querySelectorAll('.section');
+  const navLinks = document.querySelectorAll('.nav-btn');
+  const backButtons = document.querySelectorAll('.back-btn');
+  const sectionsWrapper = document.querySelector('.sections-wrapper');
+  let currentSection = 0;
+  let isScrolling = false;
+  
+  showSection(0);
+  
+  function showSection(index) {
+    if (index < 0 || index >= sections.length) return;
+    currentSection = index;
+    sections.forEach(section => section.classList.remove('active'));
+    sections[index].classList.add('active');
+    sectionsWrapper.style.transform = `translateY(-${index * 100}vh)`;
+    navLinks.forEach(link => link.classList.remove('active'));
+    const sectionId = sections[index].id;
+    const correspondingLink = document.querySelector(`.nav-btn[href="#${sectionId}"]`);
+    if (correspondingLink) correspondingLink.classList.add('active');
+    animateText(sections[index]);
+  }
+  
+  function animateText(section) {
+    const titles = section.querySelectorAll('.title-animate');
+    const texts = section.querySelectorAll('.text-animate');
+    [...titles, ...texts].forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+    });
+    setTimeout(() => {
+      titles.forEach(title => {
+        title.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        title.style.opacity = '1';
+        title.style.transform = 'translateY(0)';
+      });
+      texts.forEach((text, index) => {
+        setTimeout(() => {
+          text.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+          text.style.opacity = '1';
+          text.style.transform = 'translateY(0)';
+        }, 100 + (index * 50));
+      });
+    }, 300);
+  }
+  
+  window.addEventListener('wheel', function(e) {
+    if (isScrolling) return;
+    isScrolling = true;
+    if (e.deltaY > 0 && currentSection < sections.length - 1) {
+      showSection(currentSection + 1);
+    } else if (e.deltaY < 0 && currentSection > 0) {
+      showSection(currentSection - 1);
+    }
+    setTimeout(() => isScrolling = false, 800);
+  });
+  
+  navLinks.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('href').substring(1);
+      const targetIndex = Array.from(sections).findIndex(section => section.id === targetId);
+      if (targetIndex !== -1) showSection(targetIndex);
+    });
+  });
+  
+  backButtons.forEach(button => {
+    button.addEventListener('click', function(e) {
+      e.preventDefault();
+      const menuIndex = Array.from(sections).findIndex(section => section.id === 'menu');
+      if (menuIndex !== -1) showSection(menuIndex);
+    });
+  });
+  
+  window.addEventListener('keydown', function(e) {
+    if (e.key === 'ArrowDown' || e.key === 'PageDown') {
+      e.preventDefault();
+      showSection(currentSection + 1);
+    } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+      e.preventDefault();
+      showSection(currentSection - 1);
+    }
+  });
+});
+</script>
+
+</body>
+</html>
